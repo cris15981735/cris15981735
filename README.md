@@ -13,7 +13,8 @@ I'm finishing **Commercial Engineer** at UPLA while taking data science and prog
 
 * 🧠 Python, R, C · basic TypeScript, JavaScript, Prolog · advanced Excel · LaTeX, Markdown. Currently learning databases and statistics.
 * 💼 Open to full-time and part-time work from July 2027
-* 📄 Full resume (PDF) [Here](https://github.com/user-attachments/files/35487734/CV_Antezana.pdf)
+* 📄 Full resume (PDF) [Here](https://github.com/user-attachments/files/36469336/CV.pdf)
+
 
 [comment]:# (Esto es un comentario)
 
