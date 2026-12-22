@@ -6,10 +6,11 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/cris15981735/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cristian.antezana.p@mail.pucv.cl)
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](http://discord.com/users/cris15981735)
+[![Claude](https://img.shields.io/badge/Claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/u/antezana)
 
 
 
-I'm finishing **Commercial Engineer** at UPLA while taking data science and programming coursework at **PUCV**. I came to university after seven years at PROSEGUR coordinating cash-handling teams of 6 to 80 people — I came to data from the operations side, and the problems I find interesting are the ones a business already has. Most recent work: a market study for an AI application (UPLA, 2025), the ICPC Chilean qualifier and Expo DataHorizon PUCV (2026).
+I'm finishing **Commercial Engineering** at UPLA while taking data science and programming coursework at **PUCV**. I came to university after seven years at PROSEGUR coordinating cash-handling teams of 6 to 80 people — I came to data from the operations side, and the problems I find interesting are the ones a business already has. Most recent work: a market study for an AI application (UPLA, 2025), the ICPC Chilean qualifier and Expo DataHorizon PUCV (2026).
 
 * 🧠 Python, R, C · basic TypeScript, JavaScript, Prolog · advanced Excel · LaTeX, Markdown. Currently learning databases and statistics.
 * 💼 Open to full-time and part-time work from July 2027
